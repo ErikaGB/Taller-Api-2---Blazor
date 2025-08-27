@@ -1,0 +1,70 @@
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfoInputs.cache
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfo.cs
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.csproj.CoreCompileInputs.cache
+C:\Users\estudiante.upb\Documents\Mi primera Api\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\appsettings.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.staticwebassets.runtime.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.staticwebassets.endpoints.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.exe
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.deps.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.runtimeconfig.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.dll
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.pdb
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfoInputs.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfo.cs
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.csproj.CoreCompileInputs.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\bundle\SegundaApi.styles.css
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\projectbundle\SegundaApi.bundle.scp.css
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.dll
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\refint\SegundaApi.dll
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.pdb
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.genruntimeconfig.cache
+C:\Users\estudiante.upb\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\ref\SegundaApi.dll
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\appsettings.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.staticwebassets.endpoints.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.staticwebassets.runtime.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.exe
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.deps.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.runtimeconfig.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.dll
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\bin\Debug\net8.0\SegundaApi.pdb
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfoInputs.cache
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.AssemblyInfo.cs
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.csproj.CoreCompileInputs.cache
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\bundle\SegundaApi.styles.css
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\scopedcss\projectbundle\SegundaApi.bundle.scp.css
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.dll
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\refint\SegundaApi.dll
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.pdb
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\SegundaApi.genruntimeconfig.cache
+C:\Users\GOMEZ\Documents\SegundaApi\SegundaApi\obj\Debug\net8.0\ref\SegundaApi.dll
